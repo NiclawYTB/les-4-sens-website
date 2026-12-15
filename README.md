@@ -28,12 +28,21 @@ npm run lint
 npm run build
 ```
 
-## Contenu et vérification
-- Adresse et téléphone : informations publiques recoupées dans des annuaires et pages publiques.
-- Horaires : repris à titre provisoire d'annuaires publics ; à confirmer directement avant mise en ligne.
-- Carte : aucun plat ni tarif n'est inventé. La page carte indique explicitement que la carte officielle reste à obtenir.
-- Réservation : formulaire de demande non connecté. Il ouvre le logiciel de messagerie de l'utilisateur et ne confirme jamais une réservation.
-- Photographies : visuels distants Unsplash utilisés comme images d'ambiance de démonstration, non présentés comme des photos de l'établissement.
+## Recherche et fiabilité du contenu
+
+Le rapport de recherche, les URL sources, le niveau de fiabilité, les contradictions et les éléments à confirmer sont documentés dans [docs/RESEARCH.md](docs/RESEARCH.md).
+
+- Adresse et téléphone : informations publiques recoupées dans des annuaires et guides locaux.
+- Horaires : repris à titre indicatif de plusieurs annuaires ; ils doivent être confirmés directement.
+- Cuisine : française et européenne selon la fiche Tripadvisor attribuée à l'établissement.
+- Carte : aucun plat ni tarif n'est présenté comme actuel ; les cartes tierces trouvées ne sont pas suffisamment fiables pour publication.
+- Réservation : formulaire de demande non connecté. Il prépare un e-mail et ne confirme jamais une réservation.
+- Photographies : visuels d'ambiance utilisés à titre illustratif, non présentés comme des photos de l'établissement.
+
+## Statut SEO et mise en production
+
+Le site conserve volontairement `noindex` tant que cette démonstration indépendante n'a pas été validée par l'établissement. Aucun sitemap public ni données structurées Restaurant ne sont générés à ce stade : le domaine définitif, les informations commerciales et l'autorisation du restaurant restent à confirmer.
 
 ## Avant mise en production
+
 Obtenir l'accord écrit de l'établissement, ses photos autorisées, sa carte et ses tarifs actuels, ses horaires confirmés, ses conditions de réservation, ainsi que ses liens officiels. Remplacer les photos d'ambiance et vérifier les droits de chaque média.
